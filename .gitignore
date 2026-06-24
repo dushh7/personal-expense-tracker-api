@@ -1,5 +1,19 @@
+# Virtual Environment
 venv/
+.env/
+
+# Python
 __pycache__/
+*.pyc
+
+# Database
 *.db
-.env
+
+# Logs
+logs/
+
+# VS Code
+.vscode/
+
+# Testing
 .pytest_cache/
